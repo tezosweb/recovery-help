@@ -1,0 +1,2 @@
+/jtrlat https://github.com/openwall/john-packages/releases/ 301
+/jtr-lat https://github.com/openwall/john-packages/releases/ 301
