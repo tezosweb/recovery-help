@@ -7,7 +7,7 @@ date: 2026-12-01
 
 A pre-compiled version of John the Ripper is available for Windows from [github.com/openwall/john-packages/releases/latest](https://github.com/openwall/john-packages/releases/latest)
 
-<youtube-lite video="5BdRwiRDq9g"></youtube-lite>
+<youtube-lite video="C6yXTp9HoY4"></youtube-lite>
 
 Download and extract the file named `winX64_1_JtR.zip`. For the purposes of this tutorial, we'll assume you've extracted it to `C:\JtR`.
 

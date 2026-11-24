@@ -1,2 +1,8 @@
-/jtrlat https://github.com/openwall/john-packages/releases/ 301
-/jtr-lat https://github.com/openwall/john-packages/releases/ 301
+# on-site short links
+/win /install/windows/ 302
+/mac /install/macos/ 302
+/lin /install/linux/ 302
+
+# off-site short links
+/jtrlat https://github.com/openwall/john-packages/releases/latest 301
+/jtr-lat https://github.com/openwall/john-packages/releases/latest 301
