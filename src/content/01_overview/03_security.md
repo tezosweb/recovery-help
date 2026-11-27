@@ -7,8 +7,8 @@ date: 2026-12-01
 
 Your recovery PC stores sensitive Tezos data.
 
-* Ensure your device is in a secure location.
-* Limit access to authorized users using passwords or biometric checks.
+* Ensure you are using a private device in a secure location.
+* Limit access to authorized users using good passwords and/or biometric checks.
 * Avoid backing-up your [password `hash.txt` file](__/create-hash/) and [`tezos.pot` recovery file](__/recover/recovery-file/) to shared drives or systems such as Dropbox and OneDrive.
 * Consider disconnecting your device from the internet during password recovery runs.
 

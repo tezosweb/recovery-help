@@ -11,7 +11,7 @@ The easiest option for creating your Tezos `hash.txt` file is to download `tezos
 
 {{ SHA256 checksum }}
 ```txt
-64b3cb41c0beee298fd804c46de70cf74cd0b4557e1ca277d6427abd1fec6c57
+0b868690c2a78dcf12ee881d06995d79e55c9e80bc536db68d53f27f9a8c1802
 ```
 
 After downloading, validate the checksum above on Windows:
@@ -43,7 +43,7 @@ The `hash.txt` file content appears once you enter your:
 
 1. 15 seed words
 1. email address (in the letter case you provided)
-1. public address (36-character code starting `tz1`)
+1. public address (36-character code starting `tz`)
 
 Save the file and move it to a working directory such as `C:\tezos` on Windows or `~/tezos` on Linux or macOS.
 

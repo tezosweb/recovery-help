@@ -13,7 +13,7 @@ On recovery, the `tezos.pot` file has the same content as [your `hash.txt` file]
 
 {{ `tezos.pot` example }}
 ```txt
-your@email.com:$tezos$1*2048*tezos secret seed phrase used to create your wallet that stores coins for spending later*your@email.com*tz1XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX*abcdef0123456789fedcba9876543210cebcebcebceb:Password123
+your@email.com:$tezos$1*2048*tezos secret seed phrase used to create your wallet that stores coins for spending later*your@email.com*tzXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX*abcdef0123456789fedcba9876543210cebcebcebceb:Password123
 ```
 
 In this case, the recovered password is `Password123`.
@@ -25,3 +25,5 @@ Once recovered:
 1. Record your password in a secure place such as a password manager.
 1. Delete or move your `hash.txt` and `tezos.pot` files to a secure location.
 1. If you do not require John the Ripper again, delete its directory and `PATH` environment variable.
+
+You can now import your Tezos account into a wallet such as [Kukai](https://wallet.kukai.app/), [Temple](https://www.templewallet.com/), or [Signet](https://signetwallet.org/) by entering your seed phrase and fundraiser password.

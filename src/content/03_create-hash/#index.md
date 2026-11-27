@@ -9,13 +9,13 @@ John the Ripper requires a Tezos password `hash.txt` file before it can attempt 
 
 1. Your 15 seed words
 1. Your email address (in the letter case you provided)
-1. Your public address (36-character code starting `tz1`)
+1. Your public address (36-character code starting `tz`)
 
 `hash.txt` contains these values and a generated hash on a single line, e.g.
 
 {{ `hashes.txt` example }}
 ```txt
-$tezos$1*2048*tezos secret seed phrase used to create your wallet that stores coins for spending later*your@email.com*tz1XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX*abcdef0123456789fedcba9876543210cebcebcebceb
+$tezos$1*2048*tezos secret seed phrase used to create your wallet that stores coins for spending later*your@email.com*tzXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX*abcdef0123456789fedcba9876543210cebcebcebceb
 ```
 
 > Note: do **not** share your `hash.txt` file with anyone!

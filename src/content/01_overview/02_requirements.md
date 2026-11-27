@@ -7,7 +7,7 @@ date: 2026-12-01
 
 To attempt Tezos password recovery, you require:
 
-1. A Windows, Linux, or Mac PC.
+1. A Windows, Mac, or Linux PC.
 
    Ideally, use a fast device with one or more OpenCL-compatible graphics cards such as those [supplied by NVIDIA, AMD, and Intel](https://opencl.gpuinfo.org/listdevices.php) or Apple M chipsets.
 
@@ -25,6 +25,6 @@ To attempt Tezos password recovery, you require:
 
 1. Some password hints. The better your hints, the better your chances of password recovery.
 
-> Note: you can run password recovery tools in Windows WSL2, a virtual machine, or Docker container. These are not the fastest options and require configuration to use the host's GPU. This tutorial recommends a bare-metal installation.
+> Note: you can run password recovery tools in Windows WSL2, a virtual machine, or Docker container. These are not the fastest options and may not be able to access the host machine's GPU. This tutorial recommends a bare-metal installation.
 
 Next: **[consider security...](__/overview/security/)**

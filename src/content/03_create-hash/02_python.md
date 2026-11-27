@@ -24,12 +24,12 @@ Steps:
 
 1. Enter the John the Ripper `run` directory: `cd ~/john/run`
 
-1. Run this command on Linux or macOS, replacing the seed words, email, tz1 address, and `hash.txt` file location as necessary:
+1. Run this command on Linux or macOS, replacing the seed words, email, tz address, and `hash.txt` file location as necessary:
 
     {{ terminal }}
     ```bash
     # generate hash.txt (Linux/macOS)
-    python3 tezos2john.py 'tezos secret seed phrase used to create your wallet that stores coins for spending later' 'your@email.com' 'tz1XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' > ~/tezos/hash.txt
+    python3 tezos2john.py 'tezos secret seed phrase used to create your wallet that stores coins for spending later' 'your@email.com' 'tzXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' > ~/tezos/hash.txt
     ```
 
     > Note: if this command fails, try `python` instead of `python3`.
@@ -39,7 +39,7 @@ Steps:
     {{ terminal }}
     ```bash
     # generate hash.txt (Windows)
-    python tezos2john.py 'tezos secret seed phrase used to create your wallet that stores coins for spending later' 'your@email.com' 'tz1XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' > C:\tezos\hash.txt
+    python tezos2john.py 'tezos secret seed phrase used to create your wallet that stores coins for spending later' 'your@email.com' 'tzXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' > C:\tezos\hash.txt
     ```
 
 You can now **[start password recovery with John the Ripper...](__/recover/)**

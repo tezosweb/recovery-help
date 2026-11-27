@@ -13,12 +13,12 @@ Docker Desktop is available for [Windows](https://docs.docker.com/desktop/setup/
 
 1. Enter the John the Ripper `run` directory: `cd ~/john/run`
 
-1. Run the following `docker` command on Linux or macOS, replacing the seed words, email, tz1 address, and `hash.txt` file location as necessary:
+1. Run the following `docker` command on Linux or macOS, replacing the seed words, email, tz address, and `hash.txt` file location as necessary:
 
     {{ terminal }}
     ```bash
     # generate hash.txt (Linux/macOS)
-    docker run -it --rm --name python -v ${PWD}:/usr/src/myapp -w /usr/src/myapp python:3-alpine python tezos2john.py 'tezos secret seed phrase used to create your wallet that stores coins for spending later' 'your@email.com' 'tz1XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' > ~/tezos/hash.txt
+    docker run -it --rm --name python -v ${PWD}:/usr/src/myapp -w /usr/src/myapp python:3-alpine python tezos2john.py 'tezos secret seed phrase used to create your wallet that stores coins for spending later' 'your@email.com' 'tzXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' > ~/tezos/hash.txt
     ```
 
     The Windows Powershell command is identical except for the `hash.txt` location:
@@ -26,7 +26,7 @@ Docker Desktop is available for [Windows](https://docs.docker.com/desktop/setup/
     {{ terminal }}
     ```bash
     # generate hash.txt (Windows)
-    docker run -it --rm --name python -v ${PWD}:/usr/src/myapp -w /usr/src/myapp python:3-alpine python tezos2john.py 'tezos secret seed phrase used to create your wallet that stores coins for spending later' 'your@email.com' 'tz1XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' > C:\tezos\hash.txt
+    docker run -it --rm --name python -v ${PWD}:/usr/src/myapp -w /usr/src/myapp python:3-alpine python tezos2john.py 'tezos secret seed phrase used to create your wallet that stores coins for spending later' 'your@email.com' 'tzXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' > C:\tezos\hash.txt
     ```
 
 You can now **[start password recovery with John the Ripper...](__/recover/)**

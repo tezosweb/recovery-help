@@ -7,7 +7,7 @@ date: 2026-12-01
 
 To start Tezos password recovery, you must:
 
-1. Install John the Ripper and GPU drivers on [Windows](__/install/windows/), [macOS](__/install/macos/), and [Linux](__/install/linux/)
+1. Install John the Ripper and GPU drivers on [Windows](__/install/windows/), [macOS](__/install/macos/), or [Linux](__/install/linux/)
 
 1. [Generate a Tezos password `hash` file](__/create-hash/) that John the Ripper uses for processing, and
 
