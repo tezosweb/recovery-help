@@ -27,4 +27,4 @@ To attempt Tezos password recovery, you require:
 
 > Note: you can run password recovery tools in Windows WSL2, a virtual machine, or Docker container. These are not the fastest options and may not be able to access the host machine's GPU. This tutorial recommends a bare-metal installation.
 
-Next: **[consider security...](__/overview/security/)**
+<a href="__/overview/security/" class="button">Consider security...</a>

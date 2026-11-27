@@ -137,4 +137,6 @@ To stop processing, press <kbd>Q</kbd> or <kbd>Ctrl</kbd> | <kbd>Cmd</kbd> + <kb
 john --restore=tezos
 ```
 
-The full command shown above starts **[a quick run...](__/recover/quick-run/)**
+The full command shown above starts a quick run.
+
+<a href="__/recover/quick-run/" class="button">Start a John the Ripper quick run...</a>

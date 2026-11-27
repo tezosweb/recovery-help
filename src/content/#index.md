@@ -15,4 +15,4 @@ Tezos released a [fundraiser password recovery service](https://recovery.tezos.c
 
 If you have not recovered your password, this series of tutorials and videos shows you how to run the same recovery software on your own PC.
 
-**[Get started...](__/overview/)**
+<a href="__/overview/" class="button">Get started...</a>

@@ -47,4 +47,4 @@ The `hash.txt` file content appears once you enter your:
 
 Save the file and move it to a working directory such as `C:\tezos` on Windows or `~/tezos` on Linux or macOS.
 
-You can now **[start password recovery with John the Ripper...](__/recover/)**
+<a href="__/recover/" class="button">Start password recovery with John the Ripper...</a>

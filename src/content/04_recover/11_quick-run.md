@@ -25,4 +25,6 @@ john --format=tezos-opencl --no-log --session=tezos --min-length=7 --max-length=
 
 John the Ripper shows the password and saves it to a [`tezos.pot` file](__/recover/recovery-file/) when recovery is successful.
 
-**[Consider a masking run](__/recover/masking-run/)** if your password is not found.
+If your password is not found:
+
+<a href="__/recover/masking-run/" class="button">Start a John the Ripper masking run...</a>

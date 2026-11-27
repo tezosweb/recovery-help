@@ -81,4 +81,6 @@ john --prince=wordpart.txt --prince-elem-cnt-max=4 --format=tezos-opencl --no-lo
 
 John the Ripper shows the password and saves it to a [`tezos.pot` file](__/recover/recovery-file/) when recovery is successful.
 
-**[Consider an incremental run](__/recover/incremental-run/)** if your password is not found.
+If your password is not found:
+
+<a href="__/recover/incremental-run/" class="button">Start a John the Ripper incremental run...</a>

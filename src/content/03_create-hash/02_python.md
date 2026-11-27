@@ -42,4 +42,4 @@ Steps:
     python tezos2john.py 'tezos secret seed phrase used to create your wallet that stores coins for spending later' 'your@email.com' 'tzXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' > C:\tezos\hash.txt
     ```
 
-You can now **[start password recovery with John the Ripper...](__/recover/)**
+<a href="__/recover/" class="button">Start password recovery with John the Ripper...</a>

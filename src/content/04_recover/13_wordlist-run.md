@@ -70,4 +70,6 @@ john --wordlist=wordlist.txt --rules --format=tezos-opencl --no-log --session=te
 
 John the Ripper shows the password and saves it to a [`john.pot` file](__/recover/recovery-file/) when recovery is successful.
 
-**[Consider a PRINCE run](__/recover/prince-run/)** if your password is not found.
+If your password is not found:
+
+<a href="__/recover/prince-run/" class="button">Start a John the Ripper PRINCE run...</a>

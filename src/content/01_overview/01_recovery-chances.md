@@ -33,4 +33,4 @@ A *typical* 6-character letter-only password could be recovered in three hours o
 
 Using numbers and symbols increases the possibilities further, but having some idea about your password content or format can significantly reduce processing times.
 
-Next: **[view the requirements...](__/overview/requirements/)**
+<a href="__/overview/requirements/" class="button">View requirements...</a>

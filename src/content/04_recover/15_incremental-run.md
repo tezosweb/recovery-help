@@ -23,4 +23,6 @@ john --incremental --format=tezos-opencl --no-log --session=tezos --min-length=4
 
 John the Ripper shows the password and saves it to a [`tezos.pot` file](__/recover/recovery-file/) when recovery is successful.
 
-**[Consider other recovery options](__/recover/more-options/)** if your password is not found.
+If your password is not found:
+
+<a href="__/recover/more-options/" class="button">Try other John the Ripper options...</a>

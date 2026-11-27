@@ -59,4 +59,6 @@ john --mask=[Rr][o0]ver?s[12][90]?d?d?u?u --format=tezos-opencl --no-log --sessi
 
 John the Ripper shows the password and saves it to a [`tezos.pot` file](__/recover/recovery-file/) when recovery is successful.
 
-**[Consider a wordlist run](__/recover/wordlist-run/)** if your password is not found.
+If your password is not found:
+
+<a href="__/recover/wordlist-run/" class="button">Start a John the Ripper wordlist run...</a>

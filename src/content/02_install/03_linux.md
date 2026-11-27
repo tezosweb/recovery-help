@@ -137,4 +137,4 @@ You will either see a list of devices or an error such as *"Error: No OpenCL-cap
 john --test --format=tezos-opencl
 ```
 
-You can now **[create your Tezos password `hash.txt` file...](__/create-hash/)**
+<a href="__/create-hash/" class="button">Create your Tezos password `hash.txt` file...</a>
