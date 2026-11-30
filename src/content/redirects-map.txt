@@ -3,6 +3,10 @@
 /mac /install/macos/ 302
 /lin /install/linux/ 302
 
+/hashhtm /create-hash/tezos2john.html/ 302
+/hashpy /create-hash/python/ 302
+/hashdoc /create-hash/docker/ 302
+
 # off-site short links
 /jtrlat https://github.com/openwall/john-packages/releases/latest 301
 /jtr-lat https://github.com/openwall/john-packages/releases/latest 301

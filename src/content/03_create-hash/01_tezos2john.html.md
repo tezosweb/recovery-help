@@ -5,7 +5,9 @@ menu: tezos2john.html
 date: 2026-12-01
 ---
 
-The easiest option for creating your Tezos `hash.txt` file is to download `tezos2john.html` from this website:
+The easiest option for creating your Tezos `hash.txt` file is to download `tezos2john.html` from this website.
+
+<youtube-lite video="DbsrlVSJ-ks"></youtube-lite>
 
 <a class="button" href="__/download/tezos2john.html" download="tezos2john.html">download tezos2john.html</a>
 
