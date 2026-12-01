@@ -7,6 +7,8 @@ date: 2026-12-01
 
 A John the Ripper quick run attempts to find simpler passwords using combinations of your user name and common passwords such as "password", "qwerty", and "123456".
 
+<youtube-lite video="n0UGVNmRsrU"></youtube-lite>
+
 Start a quick run without any specific options, `cd` to your working directory and run:
 
 {{ terminal }}

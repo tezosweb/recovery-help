@@ -12,6 +12,8 @@ A John the Ripper masking run is useful when you use specific patterns to devise
 1. followed by a four-digit year which starts with `19` or `20`
 1. followed by two random uppercase letters.
 
+<youtube-lite video="U5RMTT5BXuw"></youtube-lite>
+
 The John the Ripper `--mask` option allows you to define a password *template* using [special character codes](https://github.com/openwall/john/blob/bleeding-jumbo/doc/MASK). For the password above, you'd use:
 
 ```bash

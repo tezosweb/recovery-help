@@ -7,6 +7,8 @@ date: 2026-12-01
 
 If you do not have Python but do have [Docker Desktop](https://www.docker.com/) installed, you can generate your Tezos password `hash.txt` file in a minimal Python container.
 
+<youtube-lite video="Qhljqd1Wsq4"></youtube-lite>
+
 Docker Desktop is available for [Windows](https://docs.docker.com/desktop/setup/install/windows-install/), [macOS](https://docs.docker.com/desktop/setup/install/mac-install/), and [Linux](https://docs.docker.com/desktop/setup/install/linux/). Once you have installed Docker Desktop:
 
 1. Create a working directory such as `C:\tezos` on Windows or `~/tezos` on Linux or Mac OS.

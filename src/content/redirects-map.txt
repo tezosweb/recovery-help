@@ -3,10 +3,20 @@
 /mac /install/macos/ 302
 /lin /install/linux/ 302
 
-/hashhtm /create-hash/tezos2john.html/ 302
+/hashht /create-hash/tezos2john.html/ 302
 /hashpy /create-hash/python/ 302
-/hashdoc /create-hash/docker/ 302
+/hashdo /create-hash/docker/ 302
+
+/opt /recover/generic-options/ 302
+/qui /recover/quick-run/ 302
+/mas /recover/masking-run/ 302
+/wor /recover/wordlist-run/ 302
+/pri /recover/prince-run/ 302
+/inc /recover/incremental-run/ 302
+/pot /recover/recovery-file/ 302
 
 # off-site short links
 /jtrlat https://github.com/openwall/john-packages/releases/latest 301
 /jtr-lat https://github.com/openwall/john-packages/releases/latest 301
+
+/jtrmas https://github.com/openwall/john/blob/bleeding-jumbo/doc/MASK
