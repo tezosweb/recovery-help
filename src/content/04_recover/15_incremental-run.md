@@ -7,6 +7,10 @@ date: 2026-12-01
 
 If all other options fail, an incremental run attempts every possible character combination. Processing will take considerable time and it's [unlikely to find a long password](__/overview/recovery-chances/).
 
+<youtube-lite video="kDzQvaTuxxM"></youtube-lite>
+
+To start an incremental run without any specific options, `cd` to your working directory and enter:
+
 {{ terminal }}
 ```bash
 john --incremental hash.txt

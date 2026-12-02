@@ -2,10 +2,14 @@
 title: John the Ripper PRINCE mode run
 description: A PRINCE mode tries all combinations from a list of strings you commonly use in passwords.
 menu: PRINCE mode run
-date: 2026-12-01
+date: 2026-12-02
 ---
 
-A John the Ripper PRINCE (PRobability INfinite Chained Elements) mode run is useful when you have a list of common strings you combine into a password. Perhaps you use certain names, symbol combinations, specific years, or other snippets e.g.
+A John the Ripper PRINCE (PRobability INfinite Chained Elements) mode run is useful when you have a list of partial segments you combine into a password.
+
+<youtube-lite video="L8SEnDac-vo"></youtube-lite>
+
+Perhaps you regularly use certain names, symbol combinations, specific years, or other snippets e.g.
 
 {{ `wordpart.txt` example }}
 ```txt
@@ -51,6 +55,8 @@ Include your known capitalization and symbol replacements then save these to a f
 |**Linux/macOS terminal**|`sort wordpart.txt > wordpart-sorted.txt`|
 |**online tool**|[Text Fixer](https://www.textfixer.com/tools/sort-lines-alphabetically-online.php)|
 
+> Windows users: change your editor settings to save files with Unix line endings if possible.
+
 Pass the file to `john` using the `--prince` option as well as `--prince-elem-cnt-max` to set the maximum number of string combinations:
 
 {{ terminal }}
@@ -68,7 +74,7 @@ CHRIS123!$bob
 1231967$!
 ```
 
-A 300-line wordlist with up 4 combinations typically takes a couple of days to process on a modern PC with a supported GPU. Increasing it to 5 exponentially increases the number of candidates and processing could take several weeks.
+A 300-line wordlist with up 4 combinations results in 300<sup>4</sup> or 8.1 billion password possibilities that could take a couple of days to process on a modern PC with a fast GPU. Increasing the combinations to 5 exponentially increases the number of password candidates to 2.5 trillion and processing could take several weeks on the same device.
 
 Add [generic options](__/recover/generic-options/) when possible to use the GPU, disable logs, start a session, set password lengths, and output a recovery file e.g.
 

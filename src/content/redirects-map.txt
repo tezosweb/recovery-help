@@ -2,10 +2,12 @@
 /win /install/windows/ 302
 /mac /install/macos/ 302
 /lin /install/linux/ 302
+/ins /install/ 302
 
 /hashht /create-hash/tezos2john.html/ 302
 /hashpy /create-hash/python/ 302
 /hashdo /create-hash/docker/ 302
+/hash /create-hash/ 302
 
 /opt /recover/generic-options/ 302
 /qui /recover/quick-run/ 302
@@ -14,6 +16,7 @@
 /pri /recover/prince-run/ 302
 /inc /recover/incremental-run/ 302
 /pot /recover/recovery-file/ 302
+/rec /recover/ 302
 
 # off-site short links
 /jtrlat https://github.com/openwall/john-packages/releases/latest 301

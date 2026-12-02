@@ -2,10 +2,14 @@
 title: John the Ripper wordlist run
 description: A wordlist run uses a known set of passwords with common symbol replacements.
 menu: Wordlist run
-date: 2026-12-01
+date: 2026-12-02
 ---
 
-A John the Ripper wordlist run is useful when you have a list of passwords you typically use, such as family names and weekdays, e.g.
+A John the Ripper wordlist run is useful when you have a list of passwords you typically use. Perhaps it's a list you've exported from a password manager or browser.
+
+<youtube-lite video="bqFrbRaMlrs"></youtube-lite>
+
+Perhaps your list includes family names and weekdays, e.g.
 
 {{ `wordlist.txt` example }}
 ```txt
@@ -21,7 +25,7 @@ saturday
 sunday
 ```
 
-You can use wordlist generators to create password candidate files from a smaller list of suggestions:
+You can also use wordlist generators to create password candidate files from a smaller list of suggestions:
 
 * [Passwords generator](https://weakpass.com/tools/passgen) (online tool)
 * [Custom Wordlist Generator](https://password-strength-analyzer-tool.vercel.app/) (online tool)
@@ -29,14 +33,18 @@ You can use wordlist generators to create password candidate files from a smalle
 * [COOK](https://github.com/glitchedgitz/cook) (Go app)
 * [GENOVEVA](https://github.com/joseaguardia/GENOVEVA) (shell app)
 
-Save these to a file in your working directory named `wordlist.txt` and pass it to `john` using the `--wordlist` option:
+Save these to a file in your working directory named `wordlist.txt`.
+
+> Windows users: change your editor settings to save files with Unix line endings if possible.
+
+Pass the file to `john` using the `--wordlist` option:
 
 {{ terminal }}
 ```bash
 john --wordlist=wordlist.txt hash.txt
 ```
 
-On its own, John the Ripper will examine every word for an **exact match**. Adding the `--rules` option mutates all words using capitalizations, symbol replacements, duplications, and appending common letters, symbols, and digits.
+On its own, John the Ripper will examine every word for an **exact match**. Adding the `--rules` option mutates every word using capitalizations, symbol replacements, duplications, and appending common letters, symbols, and digits.
 
 {{ terminal }}
 ```bash
