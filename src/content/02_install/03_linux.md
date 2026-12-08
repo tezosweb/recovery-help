@@ -2,7 +2,7 @@
 title: Linux installation
 description: How to install John the Ripper and its dependencies on Linux.
 menu: Linux
-date: 2026-12-01
+date: 2026-12-08
 ---
 
 You can install John the Ripper using [Flatpak](#john-the-ripper-flatpak-installation) or a [local build](#john-the-ripper-build-installation) on most Linux Operating Systems. The following instructions are for Ubuntu and similar Debian-based distributions. [Fedora instructions are available in the John the Ripper repository](https://github.com/openwall/john/blob/bleeding-jumbo/doc/INSTALL-FEDORA).
@@ -123,7 +123,7 @@ Check whether John the Ripper can access your GPUs:
 john --list=opencl-devices
 ```
 
-You will either see a list of devices or an error such as *"Error: No OpenCL-capable devices were detected"*. Test GPU performance by entering:
+You will either see a list of devices or an error such as *"No OpenCL-capable devices were detected"*. Test GPU performance by entering:
 
 {{ terminal }}
 ```bash

@@ -2,10 +2,14 @@
 title: macOS installation
 description: How to install John the Ripper and its dependencies on macOS.
 menu: macOS
-date: 2026-12-01
+date: 2026-12-08
 ---
 
-Precompiled versions of John the Ripper are [available for macOS](https://github.com/openwall/john-packages/releases/latest). If you do not have it already, [install Homebrew](https://brew.sh/) from the command line:
+Precompiled versions of John the Ripper are [available for macOS](https://github.com/openwall/john-packages/releases/latest).
+
+<youtube-lite video="Jy0S3zIOp7E"></youtube-lite>
+
+If you do not have it already, [install Homebrew](https://brew.sh/) from the command line:
 
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
@@ -36,7 +40,7 @@ Check whether John the Ripper can access your GPUs:
 john --list=opencl-devices
 ```
 
-You will either see a list of devices or an error such as *"Error: No OpenCL-capable devices were detected"*. Test GPU performance by entering:
+You will either see a list of devices or an error such as *"No OpenCL-capable devices were detected"*. Test GPU performance by entering:
 
 {{ terminal }}
 ```bash

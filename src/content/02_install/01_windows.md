@@ -2,7 +2,7 @@
 title: Windows installation
 description: How to install John the Ripper and its dependencies on Windows.
 menu: Windows
-date: 2026-12-01
+date: 2026-12-08
 ---
 
 A pre-compiled version of John the Ripper is available for Windows from [github.com/openwall/john-packages/releases/latest](https://github.com/openwall/john-packages/releases/latest)
@@ -64,7 +64,7 @@ Check whether John the Ripper can access your GPUs:
 john --list=opencl-devices
 ```
 
-You will either see a list of devices or an error such as *"Error: No OpenCL-capable devices were detected"*. Test GPU performance by entering:
+You will either see a list of devices or an error such as *"No OpenCL-capable devices were detected"*. Test GPU performance by entering:
 
 {{ terminal }}
 ```bash
