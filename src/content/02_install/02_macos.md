@@ -2,12 +2,12 @@
 title: macOS installation
 description: How to install John the Ripper and its dependencies on macOS.
 menu: macOS
-date: 2026-12-08
+date: 2026-12-10
 ---
 
 Precompiled versions of John the Ripper are [available for macOS](https://github.com/openwall/john-packages/releases/latest).
 
-<youtube-lite video="Jy0S3zIOp7E"></youtube-lite>
+<youtube-lite video="n2WvGVKUF_A"></youtube-lite>
 
 If you do not have it already, [install Homebrew](https://brew.sh/) from the command line:
 
